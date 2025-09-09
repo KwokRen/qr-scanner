@@ -60,4 +60,4 @@ COPY . .
 EXPOSE 10000
 
 # Define the command to run your app
-CMD [ "node", "api_scraper.js" ]
+CMD [ "node", "server.js" ]
